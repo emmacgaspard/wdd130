@@ -1,23 +1,154 @@
-main {
-    max-width: 840px;
-    margin: 0 auto;
+/* General styling */
+* {
+    box-sizing: border-box;
 }
 
-aside {
-    width: 20rem;
-    margin: 1rem auto;
-    border: 1px solid rgb(0 0 0 / 0.2);
-    padding: 1rem;
-    background-color: #eee;
-    color: #000;
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f5f0;
+    color: #333333;
+}
+
+/* Navigation */
+nav {
+    background-color: #1d3557;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    padding: 10px 18px;
+    display: block;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+}
+
+nav a:hover {
+    color: #e9c46a;
+    background-color: #29496f;
+}
+
+/* Main content */
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 25px;
+}
+
+h1 {
+    color: #1d3557;
     text-align: center;
+    font-size: 2.2rem;
+    margin-bottom: 30px;
+}
+
+/* Profile image */
+main img {
+    width: 300px;
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 25px auto;
+    border-radius: 8px;
+}
+
+/* Paragraphs */
+p {
+    padding: 0;
+    margin-bottom: 20px;
+    font-size: 1rem;
+}
+
+/* Haiti section */
+aside {
+    width: 94%;
+    max-width: 1100px;
+    margin: 45px auto;
+    border: 1px solid #d4e0e7;
+    padding: 30px;
+    background-color: #e8f1f5;
+    color: #333333;
+    border-radius: 10px;
+}
+
+aside h2 {
+    color: #1d3557;
+    text-align: center;
+    font-size: 1.9rem;
+    margin-top: 0;
+    margin-bottom: 25px;
 }
 
 aside img {
-    width: 200px;
+    width: 700px;
+    max-width: 100%;
     height: auto;
+    display: block;
+    margin: 25px auto;
+    border-radius: 8px;
 }
 
-p {
-    padding: 0;
+aside p {
+    line-height: 1.8;
+    text-align: left;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    border-top: 1px solid #1d3557;
+    text-align: center;
+    padding: 25px;
+    color: #1d3557;
+    background-color: #f7f5f0;
+}
+
+/* Mobile layout */
+@media screen and (max-width: 600px) {
+    nav {
+        flex-direction: column;
+        gap: 5px;
+        padding: 10px;
+    }
+
+    main {
+        margin: 25px auto;
+        padding: 0 15px;
+    }
+
+    h1 {
+        font-size: 1.6rem;
+    }
+
+    main img {
+        width: 250px;
+        max-width: 100%;
+    }
+
+    aside {
+        width: 94%;
+        padding: 18px;
+    }
+
+    aside h2 {
+        font-size: 1.5rem;
+    }
+
+    aside img {
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+    }
+
+    footer {
+        padding: 18px;
+    }
 }
